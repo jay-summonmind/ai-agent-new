@@ -1,0 +1,27 @@
+[
+  {
+    "issue_type": "no_charging",
+    "label": "No Charging",
+    "steps": ["Power cable check karo aur make sure karo ki physical damage na ho.", "Wall socket ya MCB supply check karo.", "Agar available ho to another socket try karo.", "LED indicator check karo aur color note karo."]
+  },
+  {
+    "issue_type": "slow_charging",
+    "label": "Slow Charging",
+    "steps": ["Confirm karo ki vehicle charging limit restricted nahi hai.", "Original charger cable use karo.", "Socket temperature aur supply rating check karo.", "Charger restart karke dobara try karo."]
+  },
+  {
+    "issue_type": "physically_damaged",
+    "label": "Physically Damaged",
+    "steps": ["Charger use karna immediately stop karo.", "Exposed wiring ko touch mat karo.", "Technician ke liye clear photo le lo.", "Repair booking proceed karo."]
+  },
+  {
+    "issue_type": "charger_not_working",
+    "label": "Charger Not Working",
+    "steps": ["Charger ko power-cycle karo.", "LED indicator check karo.", "Agar possible ho to another compatible vehicle try karo.", "Input socket check karo."]
+  },
+  {
+    "issue_type": "fan_issue",
+    "label": "Fan Issue",
+    "steps": ["Check karo vents blocked to nahi hain.", "Charger ko 10 minutes cool hone do.", "Lower load par charging restart karo.", "Fan noise continue ho to service book karo."]
+  }
+]

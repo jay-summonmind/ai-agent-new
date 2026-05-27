@@ -1,0 +1,41 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: evsupport
+      POSTGRES_USER: evsupport
+      POSTGRES_PASSWORD: evsupport
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  mailhog:
+    image: mailhog/mailhog:v1.0.1
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+
+  backend:
+    build: ./backend
+    env_file:
+      - ./backend/.env.example
+    volumes:
+      - ./backend/app/data:/app/app/data
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+      - mailhog
+
+  frontend:
+    build: ./frontend
+    env_file:
+      - ./frontend/.env.example
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
