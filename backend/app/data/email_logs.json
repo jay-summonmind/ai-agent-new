@@ -142,5 +142,53 @@
     "metadata": {},
     "created_at": "2026-05-26T13:11:48.512195",
     "updated_at": "2026-05-26T13:11:52.341893"
+  },
+  {
+    "log_id": "eml_4efbe9e71dd4497e844bef1bf1b4a765",
+    "tenant_id": "default",
+    "provider": "smtp",
+    "to_email": "jai@summonmind.com",
+    "subject": "In House summary - EVT-76147BA5",
+    "status": "sent",
+    "ticket_id": "EVT-76147BA5",
+    "session_id": "ses_34011793443c414da0f96eb65e62a6e0",
+    "error": null,
+    "provider_message_id": null,
+    "attempts": 1,
+    "metadata": {},
+    "created_at": "2026-05-27T05:23:11.534373",
+    "updated_at": "2026-05-27T05:23:15.194896"
+  },
+  {
+    "log_id": "eml_351086a9dcdf42bb85f59450b87d99b1",
+    "tenant_id": "default",
+    "provider": "smtp",
+    "to_email": "pankaj@summonmind.com",
+    "subject": "On Site summary - EVT-4600372E",
+    "status": "sent",
+    "ticket_id": "EVT-4600372E",
+    "session_id": "ses_64811e558ac5482db85e4837a5f57f39",
+    "error": null,
+    "provider_message_id": null,
+    "attempts": 1,
+    "metadata": {},
+    "created_at": "2026-05-27T05:37:15.762880",
+    "updated_at": "2026-05-27T05:37:19.029875"
+  },
+  {
+    "log_id": "eml_285f712690a44ffd86b0be63ab9fd936",
+    "tenant_id": "default",
+    "provider": "smtp",
+    "to_email": "abc@g.com",
+    "subject": "In House summary - EVT-5D674FB6",
+    "status": "sent",
+    "ticket_id": "EVT-5D674FB6",
+    "session_id": "ses_64811e558ac5482db85e4837a5f57f39",
+    "error": null,
+    "provider_message_id": null,
+    "attempts": 1,
+    "metadata": {},
+    "created_at": "2026-05-27T07:23:47.522612",
+    "updated_at": "2026-05-27T07:23:51.010245"
   }
 ]

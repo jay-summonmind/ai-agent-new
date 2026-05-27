@@ -7,8 +7,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     app_env: str = "development"
-    frontend_url: str = "http://localhost:3000"
-    cors_origins_raw: str = Field(default="http://localhost:3000,http://127.0.0.1:3000", alias="CORS_ORIGINS")
+    frontend_url: str = "http://localhost:3339"
+    cors_origins_raw: str = Field(default="http://localhost:3339,http://127.0.0.1:3339", alias="CORS_ORIGINS")
 
     database_url: str = "postgresql+asyncpg://evsupport:evsupport@postgres:5432/evsupport"
     jwt_secret: str = "change-me-in-production"
